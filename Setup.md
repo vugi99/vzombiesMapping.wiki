@@ -4,4 +4,5 @@
 * Rename the 'assets-development-kit' folder so you won't have duplicates if you create new ADK projects later
 
 #### Content Setup
-* git clone this repo in the 'adk project'/Content folder then it's done.
+* git clone this repo in the 'adk project'/Content folder.
+* Open the project then create your Asset Pack folder.
