@@ -4,5 +4,6 @@
 * Rename the 'assets-development-kit' folder so you won't have duplicates if you create new ADK projects later
 
 #### Content Setup
-* git clone this repo in the 'adk project'/Content folder.
+* Dowload as ZIP then extract in 'adk project'/Content folder OR git clone this repo in the 'adk project'/Content folder.
+* The files on this repo need to be in a folder named 'vzombiesMapping'.
 * Open the project then create your Asset Pack folder.
