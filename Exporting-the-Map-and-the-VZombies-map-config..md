@@ -14,5 +14,5 @@ The vzombiesMapping folder can be ignored when you export the files, it is not n
 * Then click on 'Run Editor Utility Widget'
 * Put your Asset Pack Name (Will be used for the doors models)
 * Press Generate Config Script.
-* Go to Server/Assets/'MyAssetPackName'/... (Map path) /'MyZombieMapName' then create the file names 'MyZombieMapName'.lua then put the generated config there.
+* Go to Server/Assets/'MyAssetPackName'/... (Map path) /'MyZombieMapName' then create a file named 'MyZombieMapName'.lua then put the generated config there.
 * You can now just load the map with the vzombies gamemode.
