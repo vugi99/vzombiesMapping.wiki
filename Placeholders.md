@@ -39,5 +39,5 @@
 #### - VZ_Door
 * Model : The static mesh model of the door (Placeholder scale will be used for the model)
 * Between Rooms : Between which rooms this door is, buying this door will open these rooms if they are not already opened.
-* Required Rooms : The required rooms to buy this door.
+* Required Rooms : The required rooms to buy this door. (Room ID -1 : Map Power required)
 * Price : Door price
