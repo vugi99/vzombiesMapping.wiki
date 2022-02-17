@@ -36,6 +36,7 @@
 #### - VZ_Zombie_Spawn (Only 1 per Spawn ID)
 * Spawn ID : The Spawn ID of the barricade you want this zombie to reach.
 * Room ID : In which room the spawn is (Only used for ground spawns)
+* Ground Anim : Does the zombie will play the ground anim when spawning on this spawn
 
 #### - VZ_Door
 * Model : The static mesh model of the door (Placeholder scale will be used for the model)
@@ -85,3 +86,6 @@ end)
 
 #### - VZ_Wunderfizz
 * No actor parameters
+
+#### - VZ_Static_Mesh - Used to spawn in game static meshes
+* Model : Which model it will use
