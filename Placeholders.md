@@ -94,3 +94,6 @@ end)
 
 #### - VZ_Static_Mesh - Used to spawn in game static meshes
 * Model : Which model it will use
+
+#### - VZ_HellhoundSpawn - Used to spawn dogs or bosses
+* Room ID : the room ID the spawn is in
