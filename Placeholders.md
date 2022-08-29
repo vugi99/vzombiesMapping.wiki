@@ -46,6 +46,11 @@
 
 #### - MapInfo/VZ_General_MapInfo
 * Spawn Nanos Sky : does the gamemode will spawn the nanos sky ?
+* Time : {hours, minutes}
+* Disabled Enemies : Add disabled enemies names (see Enemies Config table in Config.lua)
+* Bosses enabled : are bosses enabled
+* Sky Light Intensity : -1 for default, overwrite sky light intensity for nanos sky
+* Sun Light Intensity : -1 for default, overwrite sun light intensity for nanos sky
 
 #### - Teleporter/VZ_Teleporter_Start
 * Distance : At which distance the teleporter can be activated
