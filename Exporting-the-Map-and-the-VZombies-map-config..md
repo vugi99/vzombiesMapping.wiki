@@ -2,7 +2,7 @@ The vzombiesMapping folder can be ignored when you export the files, it is not n
 
 #### Exporting the level.
 * Don't forget to put a navmesh.
-* Put directional lights / Sky lights / Sky sphere / ... (Everyting related to the sky and global lights) to Editor Only and Editor Only Actor (Actor Settings) / Add the Sun tag to these actors. OR use VZ_General_MapInfo to disable "Spawn Nanos Sky"
+* Put directional lights / Sky lights / Sky sphere / ... (Everyting related to the sky and global lights) to Editor Only and Editor Only Actor (Actor Settings) / Add the "Sun" tag to these actors. OR use VZ_General_MapInfo to disable "Spawn Nanos Sky"
 * You can just package the project normally with your Asset Pack in it.
 * Take your Asset Pack then put it in your Server/Assets/'MyAssetPackName' folder.
 * Generate the Assets.toml with [ADK Assets.toml generator](https://docs.nanos.world/docs/next/assets-modding/creating-assets/adk-assets-development-kit#assetstoml-generator)
