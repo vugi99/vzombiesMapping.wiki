@@ -52,6 +52,7 @@
 * Sky Light Intensity : -1 for default, overwrite sky light intensity for nanos sky
 * Sun Light Intensity : -1 for default, overwrite sun light intensity for nanos sky
 * Multi-spawns : disable this to prevent VZ from adding more spawns
+* Weather : the weather used for Sky.ChangeWeather, use the WeatherType, eg : Cloudy
 
 #### - Teleporter/VZ_Teleporter_Start
 * Distance : At which distance the teleporter can be activated
