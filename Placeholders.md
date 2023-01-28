@@ -59,6 +59,8 @@
 * Destination ID : The ID used in VZ_Teleporter_Destination ( and VZ_Teleporter_Back)
 * Teleport Back Ms : the time in milliseconds to teleport the players to the Teleport Back destinations (Put 0 to not teleport back)
 * Cooldown Ms : The teleporter cooldown in milliseconds
+* Instant Teleporter : Does the teleporter is triggered when player enters it without needing to press Interact
+* Bots Allowed : Are bots allowed to go through the teleporter
 
 #### - Teleporter/VZ_Teleporter_Destination - The number of them for 1 destination ID is the number of people that can be teleported with 1 teleporter activation
 * Destination ID : the ID used in the VZ_Teleporter_Start
